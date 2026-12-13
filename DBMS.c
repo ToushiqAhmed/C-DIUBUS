@@ -133,7 +133,7 @@ void normalizeTime(char time[]) {
 }
 
 
-// PERSON 1: FILE HANDLING
+// ATIK : FILE HANDLING
 
 
 void saveBusData() {
@@ -280,7 +280,7 @@ void loadData() {
 }
 
 
-// PERSON 2: BUS SEARCH AND RESERVATION
+// TOLAYEB : BUS SEARCH AND RESERVATION
 
 void searchAndReserveBus() {
     char route[30];
@@ -377,7 +377,7 @@ void searchAndReserveBus() {
 }
 
 
-// PERSON 3: DISPLAY BUS INFORMATION
+// MALIHA : DISPLAY BUS INFORMATION
 
 
 void viewAllBuses() {
@@ -432,7 +432,7 @@ void viewBusPosition() {
 
 
 
-// PERSON 4: ADD NEW BUS AND FIND BUS
+// MUNIRA : ADD NEW BUS AND FIND BUS
 
 int findBus(int busID) {
     int i;
@@ -491,7 +491,7 @@ void addNewBus() {
 }
 
 
-// PERSON 5: VIEW RESERVATIONS AND MAIN MENU
+// TASNIM: VIEW RESERVATIONS AND MAIN MENU
 
 
 void viewMyReservations() {
