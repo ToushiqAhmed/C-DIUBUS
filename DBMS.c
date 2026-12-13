@@ -9,7 +9,6 @@
 // STRUCTURES AND GLOBAL VARIABLES
 // Shared by all five group members
 
-
 struct Bus {
     int busID;
     char busNumber[20];
