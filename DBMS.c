@@ -2,7 +2,6 @@
 #include <string.h>
 #include <ctype.h>
 #include <stdlib.h>
-
 #define MAX_BUSES 100
 #define MAX_BOOKINGS 1000
 
@@ -29,11 +28,8 @@ struct Booking bookings[MAX_BOOKINGS];
 int busCount = 0;
 int bookingCount = 0;
 
-
-// =====================================================
 // COMMON INPUT FUNCTIONS
 // Used to prevent invalid-input and infinite-loop problems
-
 
 int readLine(char text[], int size) {
     int ch;
@@ -287,7 +283,6 @@ void loadData() {
 
 // PERSON 2: BUS SEARCH AND RESERVATION
 
-
 void searchAndReserveBus() {
     char route[30];
     char time[20];
@@ -383,7 +378,6 @@ void searchAndReserveBus() {
 }
 
 
-
 // PERSON 3: DISPLAY BUS INFORMATION
 
 
@@ -441,7 +435,6 @@ void viewBusPosition() {
 
 // PERSON 4: ADD NEW BUS AND FIND BUS
 
-
 int findBus(int busID) {
     int i;
 
@@ -497,7 +490,6 @@ void addNewBus() {
 
     printf("\nNew bus added successfully!\n");
 }
-
 
 
 // PERSON 5: VIEW RESERVATIONS AND MAIN MENU
