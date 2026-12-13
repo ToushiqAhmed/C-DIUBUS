@@ -6,7 +6,6 @@
 #define MAX_BUSES 100
 #define MAX_BOOKINGS 1000
 
-// =====================================================
 // STRUCTURES AND GLOBAL VARIABLES
 // Shared by all five group members
 
