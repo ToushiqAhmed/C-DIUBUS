@@ -9,7 +9,7 @@
 // =====================================================
 // STRUCTURES AND GLOBAL VARIABLES
 // Shared by all five group members
-// =====================================================
+
 
 struct Bus {
     int busID;
@@ -35,7 +35,7 @@ int bookingCount = 0;
 // =====================================================
 // COMMON INPUT FUNCTIONS
 // Used to prevent invalid-input and infinite-loop problems
-// =====================================================
+
 
 int readLine(char text[], int size) {
     int ch;
@@ -140,11 +140,8 @@ void normalizeTime(char time[]) {
 }
 
 
-// =====================================================
 // PERSON 1: FILE HANDLING
-// Functions: saveData() and loadData()
-// Purpose: Save and load bus and reservation information
-// =====================================================
+
 
 void saveBusData() {
     FILE *file;
@@ -290,11 +287,8 @@ void loadData() {
 }
 
 
-// =====================================================
 // PERSON 2: BUS SEARCH AND RESERVATION
-// Function: searchAndReserveBus()
-// Purpose: Search buses and reserve a seat
-// =====================================================
+
 
 void searchAndReserveBus() {
     char route[30];
@@ -391,11 +385,9 @@ void searchAndReserveBus() {
 }
 
 
-// =====================================================
+
 // PERSON 3: DISPLAY BUS INFORMATION
-// Functions: viewAllBuses() and viewBusPosition()
-// Purpose: Show all buses and their positions
-// =====================================================
+
 
 void viewAllBuses() {
     int i;
@@ -448,11 +440,9 @@ void viewBusPosition() {
 }
 
 
-// =====================================================
+
 // PERSON 4: ADD NEW BUS AND FIND BUS
-// Functions: addNewBus() and findBus()
-// Purpose: Add bus information and find a bus using ID
-// =====================================================
+
 
 int findBus(int busID) {
     int i;
@@ -511,11 +501,9 @@ void addNewBus() {
 }
 
 
-// =====================================================
+
 // PERSON 5: VIEW RESERVATIONS AND MAIN MENU
-// Functions: viewMyReservations() and main()
-// Purpose: Show student reservations and run the system
-// =====================================================
+
 
 void viewMyReservations() {
     int studentID;
